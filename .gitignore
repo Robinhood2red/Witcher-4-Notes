@@ -1,0 +1,10 @@
+# Données locales du carnet
+_app/sauvegardes/
+_app/prefs.json
+_app/carnet.log
+# Musique : œuvres protégées, gardées seulement sur le PC
+_app/assets/musique/
+# Site construit
+_site/
+__pycache__/
+*.tmp
