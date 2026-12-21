@@ -418,9 +418,17 @@
     body:not(.compact) .topbar { padding: calc(8px + env(safe-area-inset-top)) 10px 8px; }
     body:not(.compact) .tools { width: 100%; }
     body:not(.compact) .tools .menu { margin-right: auto; }
-    body:not(.compact) .banner { aspect-ratio: auto; height: 190px; min-height: 0; }
-    body:not(.compact) article { margin-top: -70px; padding: 0 18px calc(90px + env(safe-area-inset-bottom)); }
+    /* Bannière entière (format 16/9, sans recadrage), texte en dessous */
+    body:not(.compact) .banner { aspect-ratio: 16 / 9; height: auto; min-height: 0; margin-top: 0; background-position: center; }
+    body:not(.compact) .banner::after {
+      background: linear-gradient(180deg, rgba(12,13,15,0) 55%, rgba(12,13,15,.85) 92%, var(--bg) 100%);
+    }
+    body:not(.compact) article { margin-top: 6px; padding: 0 18px calc(90px + env(safe-area-inset-bottom)); }
     body:not(.compact) article h1 { font-size: 1.8em; }
+    article h2 { display: block; overflow-wrap: anywhere; }
+    article h2::before { display: inline-block; vertical-align: middle; margin: 0 12px 4px 2px; }
+    article h3, article p, article li { overflow-wrap: anywhere; }
+    main { overflow-x: hidden; }
     article table { display: block; overflow-x: auto; }
     .search input { font-size: 16px; }   /* évite le zoom automatique sur iPhone */
     .note-btn .k { display: none; }
