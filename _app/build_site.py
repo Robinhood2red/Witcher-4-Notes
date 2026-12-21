@@ -15,6 +15,12 @@ import subprocess
 import sys
 from datetime import datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
+
+try:
+    PARIS = ZoneInfo("Europe/Paris")      # heure française, même sur les serveurs de GitHub
+except Exception:
+    PARIS = None                          # Windows sans base des fuseaux : heure locale du PC
 
 APP_DIR = Path(__file__).resolve().parent
 OUT = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else APP_DIR.parent / "_site"
@@ -31,7 +37,7 @@ def git_date(rel):
     try:
         out = subprocess.run(["git", "log", "-1", "--format=%cI", "--", rel], cwd=lanceur.NOTES_DIR,
                              capture_output=True, text=True, timeout=30).stdout.strip()
-        return datetime.fromisoformat(out).astimezone().strftime("%d/%m/%Y %H:%M") if out else None
+        return datetime.fromisoformat(out).astimezone(PARIS).strftime("%d/%m/%Y %H:%M") if out else None
     except Exception:
         return None
 
