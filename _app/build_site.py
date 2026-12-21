@@ -57,7 +57,7 @@ def main():
     data = {"notes": notes, "version": build, "banners": lanceur.banners(), "music": music}
     (OUT / "notes.json").write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
 
-    html = (APP_DIR / "index.html").read_text(encoding="utf-8").replace("__TOKEN__", "__STATIC__")
+    html = (APP_DIR / "index.html").read_text(encoding="utf-8").replace("__TOKEN__", "__STATIC__").replace("__BUILD__", build)
     (OUT / "index.html").write_text(html, encoding="utf-8")
     sw = (APP_DIR / "sw.js").read_text(encoding="utf-8").replace("__BUILD__", build)
     (OUT / "sw.js").write_text(sw, encoding="utf-8")

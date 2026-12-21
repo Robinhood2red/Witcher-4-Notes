@@ -319,6 +319,14 @@
   .to-top.show { opacity: 1; transform: none; pointer-events: auto; }
   .to-top:hover { color: var(--ice); border-color: var(--ice); }
 
+  .update-bar {
+    position: fixed; left: 50%; bottom: calc(20px + env(safe-area-inset-bottom)); z-index: 70; transform: translateX(-50%);
+    display: none; align-items: center; gap: 12px; white-space: nowrap;
+    background: var(--panel-2); border: 1px solid var(--line); border-left: 2px solid var(--ice);
+    padding: 8px 10px 8px 14px; font-size: 13px; box-shadow: 0 10px 30px rgba(0,0,0,.6);
+  }
+  .update-bar.show { display: flex; }
+  #wakeBtn.on { color: var(--ice); border-color: var(--ice); }
   .toast {
     position: fixed; left: 50%; bottom: 26px; z-index: 50; transform: translate(-50%, 12px);
     background: var(--panel-2); border: 1px solid var(--line); border-left: 2px solid var(--ice);
@@ -475,6 +483,7 @@
       <select class="only-compact" id="compactSelect" title="Note affichée"></select>
       <div class="tools">
         <button class="tool only-mobile menu" id="menuBtn" title="Notes, recherche et sommaire">☰ <span class="lbl">Notes</span></button>
+        <button class="tool only-mobile" id="wakeBtn" title="Garder l'écran allumé" hidden>🔆</button>
         <button class="tool" id="fsDown" title="Réduire le texte (Alt+−)">A−</button>
         <span class="fs-val only-full" id="fsVal">100 %</span>
         <button class="tool" id="fsUp" title="Agrandir le texte (Alt++)">A+</button>
@@ -530,6 +539,7 @@
   </main>
 
   <div class="nav-veil" id="navVeil"></div>
+  <div class="update-bar" id="updateBar">Nouvelle version du carnet disponible <button class="tool primary" id="updateBtn">Recharger</button></div>
   <div class="toast" id="toast"></div>
   <audio id="audio" preload="none"></audio>
 
@@ -545,6 +555,7 @@ const norm = s => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "
 /* Version en ligne (GitHub Pages) : lecture seule, notes lues dans notes.json,
    préférences gardées sur l'appareil. Le constructeur du site remplace le jeton par __STATIC__. */
 const STATIC = TOKEN === "__STATIC__";
+const BUILD = "__BUILD__";          // numéro de la version en ligne (remplacé à la construction)
 if (STATIC) document.body.classList.add("static");
 
 async function staticApi(path, body) {
@@ -1174,6 +1185,7 @@ async function checkForChanges(quiet = false) {
   try {
     const { version: v, sync } = await api("/api/version");
     if (sync && JSON.stringify(sync) !== JSON.stringify(syncState)) { syncState = sync; setOffline(false); }
+    checkBuild(v);
     if (v === version) return;
     const file = current >= 0 ? notes[current].file : null;
     const before = file && notes[current].content;
@@ -1303,6 +1315,59 @@ $("notes").addEventListener("click", e => { if (e.target.closest(".note-btn") &&
 $("toc").addEventListener("click", e => { if (e.target.closest("a")) closeNav(); });
 q.addEventListener("keydown", e => { if (e.key === "Enter" && matchMedia("(max-width: 760px)").matches) { closeNav(); q.blur(); } });
 
+/* ---------- Glisser : changer de note, ouvrir / fermer le menu ---------- */
+const PHONE = () => matchMedia("(max-width: 760px)").matches && !COMPACT;
+let touch = null;
+document.addEventListener("touchstart", e => {
+  if (!PHONE() || e.touches.length !== 1 || editing) { touch = null; return; }
+  const t = e.touches[0];
+  // Les tableaux défilent de côté : on ne les détourne pas.
+  touch = e.target.closest(".table-wrap, table, input, textarea, .player") ? null : { x: t.clientX, y: t.clientY, time: Date.now() };
+}, { passive: true });
+document.addEventListener("touchend", e => {
+  if (!touch) return;
+  const t = e.changedTouches[0], dx = t.clientX - touch.x, dy = t.clientY - touch.y, start = touch.x, slow = Date.now() - touch.time > 800;
+  touch = null;
+  if (slow || Math.abs(dx) < 70 || Math.abs(dx) < Math.abs(dy) * 2) return;     // geste lent, court ou vertical
+  if (getSelection().toString()) return;                          // sélection de texte en cours
+  const navOpen = document.body.classList.contains("nav-open");
+  if (navOpen) { if (dx < 0) closeNav(); return; }
+  if (start < 32 && dx > 0) { document.body.classList.add("nav-open"); return; }   // depuis le bord gauche
+  step(dx < 0 ? 1 : -1);
+  toast(notes[current].title);
+}, { passive: true });
+
+/* ---------- Écran toujours allumé (pendant une partie) ---------- */
+let wakeLock = null;
+async function setWake(on, quiet) {
+  try {
+    if (on) {
+      wakeLock = await navigator.wakeLock.request("screen");
+      wakeLock.addEventListener("release", () => { wakeLock = null; });
+    } else if (wakeLock) { await wakeLock.release(); wakeLock = null; }
+    $("wakeBtn").classList.toggle("on", on);
+    $("wakeBtn").title = on ? "L'écran reste allumé (toucher pour arrêter)" : "Garder l'écran allumé";
+    savePrefs({ wake: on });
+    if (!quiet) toast(on ? "L'écran restera allumé" : "Veille normale de l'écran");
+  } catch (e) {
+    $("wakeBtn").classList.remove("on");
+    if (!quiet) toast("Impossible de garder l'écran allumé", true);
+  }
+}
+if ("wakeLock" in navigator) {
+  $("wakeBtn").hidden = false;
+  $("wakeBtn").onclick = () => setWake(!$("wakeBtn").classList.contains("on"));
+  // Le système libère le verrou quand l'appli passe en arrière-plan : on le reprend au retour.
+  document.addEventListener("visibilitychange", () => { if (!document.hidden && prefs.wake && !wakeLock) setWake(true, true); });
+}
+
+/* ---------- Nouvelle version en ligne ---------- */
+function checkBuild(v) {
+  if (STATIC && v && v !== BUILD) $("updateBar").classList.add("show");
+}
+// Adresse unique pour passer outre la copie gardée par les serveurs de GitHub (jusqu'à 10 min).
+$("updateBtn").onclick = () => location.replace(location.pathname + "?v=" + Date.now());
+
 /* =================================================================
    Raccourcis
    ================================================================= */
@@ -1354,9 +1419,17 @@ window.addEventListener("beforeunload", () => {
       i = noteIndexByFile(prefs.compactNote);
       if (i < 0) i = notes.findIndex(n => /aide-m/i.test(n.file));
     } else {
-      i = noteIndexByFile(localStorage.getItem("lastNote"));
+      const asked = new URLSearchParams(location.search).get("note");      // raccourci de l'icône
+      i = asked ? noteIndexByFile(asked) : -1;
+      if (i < 0) i = noteIndexByFile(localStorage.getItem("lastNote"));
+      else localStorage.removeItem("scroll:" + notes[i].file);
     }
     open(i >= 0 ? i : order[0]);
+  }
+  if (STATIC) {
+    checkBuild(version);
+    if (location.search) history.replaceState(null, "", location.pathname);
+    if (prefs.wake && "wakeLock" in navigator) setWake(true, true);
   }
   if (STATIC) {
     setInterval(() => { if (!document.hidden) checkForChanges(); }, 60000);

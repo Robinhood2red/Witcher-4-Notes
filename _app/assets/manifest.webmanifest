@@ -10,7 +10,55 @@
   "background_color": "#0c0d0f",
   "theme_color": "#0c0d0f",
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Aide-mémoire pour jouer Ciri",
+      "short_name": "Aide-mémoire",
+      "url": "../?note=Aide-m%C3%A9moire%20pour%20jouer%20Ciri.md",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Suivi des annonces 2027",
+      "short_name": "Suivi 2027",
+      "url": "../?note=Suivi%20des%20annonces%202027.md",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Ciri : vécu, relations et bonheur",
+      "short_name": "Ciri",
+      "url": "../?note=Ciri%20-%20V%C3%A9cu%2C%20relations%20et%20bonheur.md",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
   ]
 }
