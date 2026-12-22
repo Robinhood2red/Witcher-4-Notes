@@ -297,6 +297,19 @@ Le bonheur de Ciri ne dépend **pas forcément d'une romance**. Ce qui lui a le 
 
 > Si quelqu'un entre un jour dans sa vie, le plus beau cadeau serait **un endroit où poser ses épées, en sachant qu'elle peut les reprendre quand elle veut.**
 
+### Les cinq piliers de son bonheur *(interprétation)*
+Du plus important au moins important :
+1. **Choisir sa vie.** D'autres ont toujours décidé pour elle. Même un mauvais choix, si c'est le sien, vaut mieux qu'une bonne décision imposée.
+2. **Un foyer qui n'est pas une cage.** Un endroit et des gens qu'elle retrouve librement.
+3. **Se pardonner.** Tant qu'elle porte la culpabilité de la période Falka et pense ne pas mériter d'être aimée, elle risque de fuir ceux qui l'aiment.
+4. **Un sens à elle.** Être sorceleuse parce qu'elle y croit, pas pour ressembler à Geralt ni pour expier. Protéger les faibles, sans s'y sacrifier.
+5. **De la légèreté.** Rire, jouer, perdre du temps : le signe qu'elle se sent en sécurité.
+
+La romance vient après : elle peut embellir ces piliers, pas les remplacer.
+
+- **La tension à surveiller :** la liberté l'éloigne, le foyer la retient. L'équilibre serait de **pouvoir partir sans perdre sa place, et revenir sans perdre sa liberté**. Dans ma partie de *The Witcher 3*, c'est ce que Geralt et Yennefer peuvent lui offrir à Corvo Bianco.
+- **En jeu, avant un grand choix :** « Est-ce qu'elle fait ça par envie, ou par peur, culpabilité ou colère ? »
+
 ### Seule, mais jamais isolée
 - **« Mieux vaut être seule que mal accompagnée. »** Finir sans romance est une fin heureuse valable si personne ne mérite sa confiance.
 - **En revanche, une Ciri sans aucun lien n'a pas de sens.** Elle a besoin d'**au moins un ami d'une loyauté sans faille**, combattant ou non. L'absence de romance ne doit jamais devenir de l'isolement : sa plus grande peur est l'abandon, et ce qui la porte depuis l'enfance, c'est sa famille de cœur (Geralt, Yennefer, Kaer Morhen).
