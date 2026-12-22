@@ -6,7 +6,7 @@ bannière: ciri-sombre
 
 > **Statut :** interprétation personnelle fondée sur les livres d'Andrzej Sapkowski et les jeux de CD Projekt RED.
 > Ce n'est **pas** une prédiction du scénario de *The Witcher 4* : l'amour n'est pas une science exacte.
-> Dernière mise à jour : 21/12/2026
+> Dernière mise à jour : 22/12/2026
 >
 > **Repères de fiabilité :** **canon** = livres de Sapkowski, jeux et déclarations officielles de CD Projekt · *(selon les fans)* = estimation de wiki ou de communauté · *(interprétation)* = ma lecture · *(spéculation)* = hypothèse sans appui · *(à vérifier)* = source pas encore confirmée.
 
@@ -59,6 +59,7 @@ Presque tous ceux qui ont « voulu » Ciri voulaient en fait **ce qu'elle repré
 **Kaer Morhen (Vesemir, Eskel, Lambert, Coën) et Triss**
 - **Pourquoi ça a réussi :** pour la première fois, Ciri est entourée de gens qui ne veulent **rien** d'elle. Ils la forment, la taquinent, la protègent.
 - **Triss** y joue un rôle de grande sœur, pleine de douceur.
+- **Sa faille :** membre de la Loge des magiciennes, elle n'a pas prévenu ses amis du projet d'unir Ciri à Tankred de Kovir *(canon, livres)*.
 - **Leçon :** une **famille de cœur** fait plus pour elle que n'importe quelle romance.
 
 **Vysogota, l'ami qui ne juge pas** (*La Tour de l'Hirondelle*)
@@ -370,12 +371,22 @@ Le bonheur de Ciri ne dépend **pas forcément d'une romance**. Ce qui lui a le 
 
 ---
 
-## 11. Faits confirmés sur *The Witcher 4* (au 21/12/2026)
+## 11. Faits confirmés sur *The Witcher 4* (au 22/12/2026)
 
 - Ciri est la protagoniste, en sorceleuse (médaillon de l'École du Lynx).
-- Trailer « World on the Brink » aux Game Awards 2026 (10 décembre) : Cintra explorable, présence de Kovir.
-- Casting : Lady Gaga (Aurelia Vanderhoff, gouverneure de Cintra, présentée comme une vampire ; l'orthographe du nom varie selon les articles), Matthew Lewis (roi Tankred Thyssen de Kovir), Travis Fimmel (Zayin, sorceleur vétéran de l'École du Griffon, liée à Kovir), retour d'Iorveth.
-- Geralt est présent, plus âgé, avec un nouveau design. Son rôle exact et le fait qu'il soit jouable ne sont pas confirmés.
-- Premier jeu d'une nouvelle trilogie.
+- Trailer « World on the Brink » (Game Awards, 10/12/2026) : cinématique, pas de gameplay.
+- **Cintra et Kovir :** deux mondes ouverts séparés. Cintra est partagée entre loyalistes nilfgaardiens et patriotes cintriens.
+- Une nouvelle **Conjonction des Sphères** commence et dérègle la magie.
+- **Aurelia Vanderhoff** (Lady Gaga) : gouverneure nilfgaardienne de Cintra. Créature inédite, pas une vampire classique (Sebastian Kalemba). Philipp Weber refuse d'en faire une simple antagoniste.
+- **Tankred Thyssen** (Matthew Lewis) : roi de Kovir, sujet à des accès de folie récents.
+- **Zayin** (Travis Fimmel) : sorceleur vétéran de l'École du Griffon, loyal à la couronne de Kovir. Sa vision du métier crée des conflits avec Ciri. Weber le compare à Letho.
+- **Iorveth** revient, comme commandant des Scoia'tael.
+- **Geralt** : présent, plus âgé, avec un nouveau design. Mentor de Ciri, **non jouable** (Gosia Mitręga, GamesBeat, décembre 2026).
+- **Choix de *The Witcher 3* :** les fins seront prises en compte, méthode non révélée (Kalemba, PC Gamer, 17/12/2026).
+- Premier jeu d'une nouvelle trilogie. Il contiendra des indices sur les suites (Weber, Bloomberg, décembre 2026).
+- **Taille :** carte et nombre de quêtes « plus ou moins » comme *The Witcher 3* (Kalemba, décembre 2024). Aucune durée annoncée.
+- **Extensions :** peu probables (Michał Nowakowski, mai 2026).
 - Date de sortie, plateformes et calendrier : voir [CD Projekt - Studio, sortie et calendrier](CD%20Projekt%20-%20Studio,%20sortie%20et%20calendrier.md).
-- **Aucune romance confirmée** pour Ciri à ce jour.
+- **Romances :** présence confirmée (Kalemba, GameSpot, décembre 2024), aucun partenaire annoncé.
+
+*Sources : [CD Projekt Red (communiqué du 11/12/2026)](https://press.cdprojektred.com/en/news/1933/lady-gaga-matthew-lewis-and-travis-fimmel-join-the-witcher-4-cinematic-trailer-revealed-at-the-game-awards), [PC Games (interview de Philipp Weber)](https://www.pcgames.de/The-Witcher-4-Spiel-73629/Specials/Interview-Quest-Director-Philipp-Weber-Ciri-Lady-Gaga-1562607/), [Wccftech (Geralt non jouable)](https://wccftech.com/the-witcher-4-geralt-not-playable-his-story-has-ended/), [N4G (fins de TW3)](https://n4g.com/witcher-4-witcher-3-endings-solution-2), [The Game Post (taille de la carte)](https://thegamepost.com/the-witcher-4-map-size-same-the-witcher-3/), [Game Informer (extensions)](https://gameinformer.com/2026/05/29/dont-expect-witcher-4-expansions-as-cdpr-ceo-says-the-studio-wants-to-release-3-witcher), [GamesRadar (indices sur les suites)](https://www.gamesradar.com/games/the-witcher/the-witcher-4-will-tease-future-witcher-games-cd-projekt-red-says-but-you-might-not-realize-when-you-see-it/), [MP1st (romances)](https://mp1st.com/news/the-witcher-4-romance-confirmed-cdpr-aims-super-compelling).*

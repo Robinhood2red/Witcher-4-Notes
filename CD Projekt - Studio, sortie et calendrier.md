@@ -6,20 +6,21 @@ bannière: montagnes
 
 > Tout ce qui concerne le studio, la date de sortie, les finances et les rendez-vous à suivre.
 > Pour Ciri et le contenu du jeu, voir [Ciri - Vécu, relations et bonheur](Ciri%20-%20Vécu,%20relations%20et%20bonheur.md).
-> Dernière mise à jour : 21/12/2026
+> Dernière mise à jour : 22/12/2026
 
 ---
 
 ## 1. Ce qui est officiel
 
-- **Fenêtre de sortie :** **2028**, rapportée lors des Game Awards 2026 (10 décembre). Pas de date ni de trimestre.
-  - Des articles d'août 2026 (TechSpot, à l'annonce du remaster) parlaient déjà d'un objectif 2028. Je n'ai pas encore lu de communiqué officiel qui le dise noir sur blanc : *(à vérifier)*.
+- **Fenêtre de sortie :** **2028**, confirmée par le communiqué officiel du 11/12/2026. Pas de date ni de trimestre.
+  - Des articles d'août 2026 (TechSpot, à l'annonce du remaster) parlaient déjà d'un objectif 2028.
 - **Historique de la communication :**
   - Fin 2025, dans ses résultats financiers : pas de sortie en 2026. La presse en a déduit « 2027 au plus tôt ».
   - Le directeur financier, Piotr Nielubowicz, refusait alors de donner une date précise.
-- **Plateformes :** PC, PlayStation 5, Xbox Series X|S.
+- **Plateformes :** PlayStation 5, Xbox Series X|S et PC (GOG, Steam, Epic Games Store, Battle.net).
 - **Moteur :** Unreal Engine 5 (abandon du moteur maison REDengine).
 - **Trilogie :** le studio vise **trois jeux Witcher en six ans**. Selon TechSpot, ces six ans courent à partir de la **fin de la production de TW4**, pas d'aujourd'hui.
+- **Extensions de TW4 :** peu probables, à cause de ce plan de trois jeux en six ans (Michał Nowakowski, mai 2026).
 
 ### Les autres projets Witcher
 - **The Witcher 3 Remastered** : sorti le 29 septembre 2026, gratuit pour les possesseurs du jeu, sur PC, PS5, Xbox Series X|S et Switch 2. Annoncé à la Gamescom 2026.
@@ -79,7 +80,7 @@ bannière: montagnes
 | Fin août | Résultats du 1er semestre |
 | Fin novembre | Résultats du 3e trimestre |
 
-**À en attendre :** une confirmation de 2028 ou un report, l'avancement de la production. Pas de trailer.
+**À en attendre :** une date plus précise ou un report, l'avancement de la production. Pas de trailer.
 
 ### Les salons (images et contenu)
 | Période | Événement | Probabilité pour TW4 |
@@ -119,3 +120,5 @@ bannière: montagnes
 - [GamesRadar – guide de Songs of the Past](https://www.gamesradar.com/games/the-witcher/the-witcher-3-songs-of-the-past-guide/)
 - [CD Projekt – annonce du remaster et de Songs of the Past](https://www.cdprojekt.com/en/media/news/the-witcher-3-wild-hunt-remastered-announced-songs-of-the-past-gets-first-look/)
 - [TechSpot – remaster gratuit, TW4 visé pour 2028](https://techspot.com/news/113605-witcher-3-free-remaster-witcher-4-targeting-2028-release.html)
+- [CD Projekt Red – communiqué officiel du 11/12/2026 (sortie en 2028, plateformes)](https://press.cdprojektred.com/en/news/1933/lady-gaga-matthew-lewis-and-travis-fimmel-join-the-witcher-4-cinematic-trailer-revealed-at-the-game-awards)
+- [Game Informer – pas d'extensions à attendre pour TW4](https://gameinformer.com/2026/05/29/dont-expect-witcher-4-expansions-as-cdpr-ceo-says-the-studio-wants-to-release-3-witcher)

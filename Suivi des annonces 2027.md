@@ -6,15 +6,15 @@ bannière: brume
 
 > Cochez chaque rendez-vous une fois passé, et notez ce qui a été annoncé.
 > Le calendrier détaillé et les probabilités sont dans [CD Projekt - Studio, sortie et calendrier](CD%20Projekt%20-%20Studio,%20sortie%20et%20calendrier.md).
-> Dernière mise à jour : 21/12/2026
+> Dernière mise à jour : 22/12/2026
 
 ---
 
 ## Point de départ (fin 2026)
 
-- **Fenêtre de sortie :** 2028, sans date ni trimestre.
+- **Fenêtre de sortie :** 2028, sans date ni trimestre (communiqué officiel du 11/12/2026).
 - **Dernier contenu :** trailer « World on the Brink » aux Game Awards 2026.
-- **À surveiller :** confirmation de 2028 ou report en 2029.
+- **À surveiller :** date précise ou report en 2029.
 
 ---
 
@@ -64,7 +64,10 @@ bannière: brume
 
 | Date | Source | Ce qui a été annoncé |
 |---|---|---|
-| 10/12/2026 | The Game Awards 2026 | Trailer « World on the Brink », Cintra explorable, casting (Lady Gaga, Matthew Lewis, Travis Fimmel), sortie en 2028 |
+| 17/12/2026 | PC Gamer (Kalemba) | Les fins de TW3 seront prises en compte |
+| 12/2026 | GamesBeat (Mitręga) | Geralt n'est pas jouable |
+| 10/12/2026 | The Game Awards 2026 | Trailer « World on the Brink », Cintra et Kovir explorables, nouvelle Conjonction des Sphères, casting (Lady Gaga, Matthew Lewis, Travis Fimmel), sortie en 2028 |
+| 05/2026 | Résultats du 1er trimestre 2026 (Nowakowski) | Extensions peu probables |
 
 ---
 
