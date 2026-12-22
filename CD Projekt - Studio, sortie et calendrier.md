@@ -17,10 +17,10 @@ bannière: montagnes
 - **Historique de la communication :**
   - Fin 2025, dans ses résultats financiers : pas de sortie en 2026. La presse en a déduit « 2027 au plus tôt ».
   - Le directeur financier, Piotr Nielubowicz, refusait alors de donner une date précise.
-- **Plateformes :** PlayStation 5, Xbox Series X|S et PC (GOG, Steam, Epic Games Store, Battle.net).
+- **Plateformes :** PlayStation 5, Xbox Series X|S et PC (GOG, Steam, Epic Games Store ; Battle.net *(à vérifier)*).
 - **Moteur :** Unreal Engine 5 (abandon du moteur maison REDengine).
 - **Trilogie :** le studio vise **trois jeux Witcher en six ans**. Selon TechSpot, ces six ans courent à partir de la **fin de la production de TW4**, pas d'aujourd'hui.
-- **Extensions de TW4 :** peu probables, à cause de ce plan de trois jeux en six ans (Michał Nowakowski, mai 2026).
+- **Extensions de TW4 :** peu probables, mais pas exclues : ce serait « difficile » à cause de ce plan de trois jeux en six ans (Michał Nowakowski, mai 2026).
 
 ### Les autres projets Witcher
 - **The Witcher 3 Remastered** : sorti le 29 septembre 2026, gratuit pour les possesseurs du jeu, sur PC, PS5, Xbox Series X|S et Switch 2. Annoncé à la Gamescom 2026.

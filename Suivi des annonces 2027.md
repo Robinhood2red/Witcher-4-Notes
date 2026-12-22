@@ -67,7 +67,7 @@ bannière: brume
 | 17/12/2026 | PC Gamer (Kalemba) | Les fins de TW3 seront prises en compte |
 | 12/2026 | GamesBeat (Mitręga) | Geralt n'est pas jouable |
 | 10/12/2026 | The Game Awards 2026 | Trailer « World on the Brink », Cintra et Kovir explorables, nouvelle Conjonction des Sphères, casting (Lady Gaga, Matthew Lewis, Travis Fimmel), sortie en 2028 |
-| 05/2026 | Résultats du 1er trimestre 2026 (Nowakowski) | Extensions peu probables |
+| 05/2026 | Résultats du 1er trimestre 2026 (Nowakowski) | Extensions peu probables, mais pas exclues |
 
 ---
 
