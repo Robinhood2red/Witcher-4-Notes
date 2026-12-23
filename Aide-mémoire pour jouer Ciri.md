@@ -23,6 +23,24 @@ bannière: ciri
 
 ---
 
+## 80 % Ciri, 20 % moi
+
+> Il n'y a pas une seule vraie Ciri : chaque option est une Ciri possible. **Laquelle est-ce que je construis ?** Je vise une Ciri **cohérente**, pas parfaite.
+
+- **80 % Ciri :** le ton, les réactions, les relations, les promesses.
+- **20 % moi :** le style de combat, l'exploration, l'ordre des quêtes, et le choix entre deux options qui lui ressemblent autant.
+
+### Face à un choix difficile
+- **Il lui ressemble, mais me dérange :** je le joue.
+- **Deux choix lui ressemblent autant :** je prends celui que je préfère.
+- **Il trahit une de ses constantes :** je le refuse, même s'il rapporte plus.
+
+### Ma tendance à surveiller
+- **Protéger en secret** : mentir ou agir dans le dos de quelqu'un pour l'épargner. Ciri déteste qu'on décide pour elle ; si elle le fait aux autres, ça doit lui coûter.
+- **La question à me poser :** « Quand je protège quelqu'un, est-ce que je le lui dis ? »
+
+---
+
 ## Ses constantes (à ne jamais trahir)
 
 - Elle **refuse d'être utilisée**.
