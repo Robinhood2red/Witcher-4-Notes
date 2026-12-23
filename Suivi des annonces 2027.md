@@ -98,6 +98,13 @@ bannière: brume
 - **Si Ciri reprend le trône :** une fin ambiguë, mauvaise pour elle.
 - **Le choix le plus déchirant :** sauver le monde (ou une grande partie), ou une personne qu'elle aime (Geralt, Yennefer, une romance, un ami très proche).
 
+### Ma théorie sur le temps *(spéculation, 23/12/2026)*
+
+> Le temps est au cœur de l'histoire. La Conjonction revient par cycles, et en devenant sorceleuse, Ciri a peut-être perdu une partie de son pouvoir sur le temps, juste au moment où le monde en aurait besoin.
+
+- **Ce que j'ai vu :** dans « World on the Brink », une horloge apparaît vers le milieu, juste avant la tempête.
+- **Ma lecture :** la tempête représente probablement la Conjonction, et l'horloge annonce son retour.
+
 ---
 
 ## Bilan de l'année
