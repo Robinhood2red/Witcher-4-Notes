@@ -6,7 +6,7 @@ bannière: ciri
 
 > Fiche courte à garder sous la main pendant *The Witcher 4*.
 > Le détail est dans [Ciri - Vécu, relations et bonheur](Ciri%20-%20Vécu,%20relations%20et%20bonheur.md).
-> Dernière mise à jour : 21/12/2026
+> Dernière mise à jour : 23/12/2026
 > Les constantes et conseils ci-dessous sont **ma lecture** des livres et de *TW3*, pas des faits officiels.
 
 ---
@@ -82,6 +82,37 @@ Instrumentalisation · décider à sa place · pactiser avec ses persécuteurs �
 | **Iorveth / les elfes** | Compassion pour les opprimés, méfiance envers qui voit en elle le Sang Ancien. |
 | **Contrats / peur des mutants** | Compassion, mais une impulsivité qui peut la rendre plus dure que Geralt face à l'injustice. |
 | **Geralt** | Amour et respect, mais des choix qui restent **les siens**, même s'il n'est pas d'accord. |
+
+---
+
+## Ma fin de TW3 pour TW4
+
+> **Ciri sorceleuse, Roche vivant.** C'est la version que je veux garder pour *TW4*. **À rejouer** : ce n'est pas encore celle de ma partie.
+
+### Ce que j'ai vécu
+- **Premier essai :** Roche sauvé, mais Ciri impératrice et Redania vaincue.
+- **Après rechargement :** j'ai laissé mourir Roche à contrecœur. Dijkstra dirige le Nord, Ciri est libre et sorceleuse, sans mutations.
+
+### Comment obtenir la fin visée *(selon les guides)*
+- [ ] Faire les quêtes du complot contre Radovid **avant l'île des Brumes**.
+- [ ] Après la mort de Vesemir : remonter le moral de Ciri (boules de neige), ne pas lui proposer de boire.
+- [ ] Partir directement pour Velen, **sans emmener Ciri voir Emhyr**.
+- [ ] Laisser Ciri aller **seule** face à la Loge : une marque de confiance, pas un abandon.
+- [ ] La laisser tout casser dans le labo d'Avallac'h.
+- [ ] L'accompagner sur la tombe de Skjall.
+- [ ] Finir « Raison d'État » **avant la bataille finale contre la Chasse sauvage**, en défendant Roche, Ves et Thaler contre Dijkstra.
+
+### Le monde qui en résulte
+- Ciri est libre et sorceleuse. Geralt fait croire à Emhyr qu'elle est morte.
+- Roche, Ves et Thaler sont vivants. La Temeria est rétablie comme État vassal.
+- Radovid et Dijkstra sont morts. Nilfgaard gagne la guerre et Emhyr garde le pouvoir.
+
+### À surveiller dans TW4 *(spéculation)*
+- Ciri à Cintra, sous une gouverneure nilfgaardienne, alors que son père la croit morte.
+- Une réaction d'Iorveth au sort de Roche : un bon test pour voir si mes choix comptent.
+- La façon de reprendre mes choix (sauvegarde ou questionnaire) n'est pas encore annoncée.
+
+> **Mon principe :** Geralt soutient Ciri sans l'étouffer, et ne la délaisse jamais.
 
 ---
 
