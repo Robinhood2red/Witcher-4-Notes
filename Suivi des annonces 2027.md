@@ -6,7 +6,7 @@ bannière: brume
 
 > Cochez chaque rendez-vous une fois passé, et notez ce qui a été annoncé.
 > Le calendrier détaillé et les probabilités sont dans [CD Projekt - Studio, sortie et calendrier](CD%20Projekt%20-%20Studio,%20sortie%20et%20calendrier.md).
-> Dernière mise à jour : 22/12/2026
+> Dernière mise à jour : 23/12/2026
 
 ---
 
@@ -68,6 +68,17 @@ bannière: brume
 | 12/2026 | GamesBeat (Mitręga) | Geralt n'est pas jouable |
 | 10/12/2026 | The Game Awards 2026 | Trailer « World on the Brink », Cintra et Kovir explorables, nouvelle Conjonction des Sphères, casting (Lady Gaga, Matthew Lewis, Travis Fimmel), sortie en 2028 |
 | 05/2026 | Résultats du 1er trimestre 2026 (Nowakowski) | Extensions peu probables, mais pas exclues |
+
+---
+
+## Fuites et rumeurs
+
+> Rien d'officiel ici. Une ligne par info, la plus récente en haut, avec la source **d'origine** : dix articles qui citent le même message ne font qu'une source.
+> Statut : **en attente**, **confirmée** ou **démentie**. Une info confirmée passe aussi dans le journal des annonces.
+
+| Date | Source d'origine | Fuite ou rumeur | Statut |
+|---|---|---|---|
+| – | – | Rien pour l'instant | – |
 
 ---
 

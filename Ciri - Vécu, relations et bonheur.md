@@ -6,9 +6,9 @@ bannière: ciri-sombre
 
 > **Statut :** interprétation personnelle fondée sur les livres d'Andrzej Sapkowski et les jeux de CD Projekt RED.
 > Ce n'est **pas** une prédiction du scénario de *The Witcher 4* : l'amour n'est pas une science exacte.
-> Dernière mise à jour : 22/12/2026
+> Dernière mise à jour : 23/12/2026
 >
-> **Repères de fiabilité :** **canon** = livres de Sapkowski, jeux et déclarations officielles de CD Projekt · *(selon les fans)* = estimation de wiki ou de communauté · *(interprétation)* = ma lecture · *(spéculation)* = hypothèse sans appui · *(à vérifier)* = source pas encore confirmée.
+> **Repères de fiabilité :** **canon** = livres de Sapkowski, jeux et déclarations officielles de CD Projekt · *(selon les fans)* = estimation de wiki ou de communauté · *(interprétation)* = ma lecture · *(spéculation)* = hypothèse sans appui · *(fuite)* = info non officielle, à garder à part même si elle semble crédible · *(à vérifier)* = source pas encore confirmée.
 
 ---
 
