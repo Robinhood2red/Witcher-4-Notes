@@ -120,5 +120,6 @@ Instrumentalisation · décider à sa place · pactiser avec ses persécuteurs �
 
 - **Combat :** challenge maximal. Recharger après une mort, oui.
 - **Scénario :** je recharge si un résultat ne convient pas à Ciri, même loin en arrière (je l'ai fait dans *TW3* pour la fin sorceleuse). Plusieurs sauvegardes manuelles avant les grands moments, les conséquences de *TW4* pouvant arriver tard.
+- **Spoilers :** histoire, personnages et images de gameplay, oui. Stratégies (potions, enchantements, patterns des ennemis), non : je m'organise par moi-même, et je cherche de l'aide seulement si je coince vraiment, un indice d'abord.
 - **Sentiments :** prudence. On ne joue pas avec son cœur à la légère.
 - **Mon esprit protecteur :** je suis le **gardien de son histoire**, pas son gardien. Éviter les choix de parent anxieux.
