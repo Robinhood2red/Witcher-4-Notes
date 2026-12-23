@@ -82,6 +82,24 @@ bannière: brume
 
 ---
 
+## Mes paris sur TW4 *(spéculation)*
+
+> Paris faits le 23/12/2026, à ne plus modifier. Verdict une fois le jeu terminé.
+
+| Pari | Ma confiance | Verdict |
+|---|---|---|
+| **Aurelia** sera ennemie ou alliée selon mes choix | 80 % | |
+| **Zayin** décevra Ciri par son comportement | 80 % | |
+| **Zayin** trahira Ciri | 50 % | |
+| **Geralt** sera vivant à la fin du jeu | 100 % | |
+| **Ciri** pourra reprendre le trône de Cintra | 50 % | |
+| **La Conjonction des Sphères** prendra fin à la fin de ce jeu | 90 % | |
+
+- **Si Ciri reprend le trône :** une fin ambiguë, mauvaise pour elle.
+- **Le choix le plus déchirant :** sauver le monde (ou une grande partie), ou une personne qu'elle aime (Geralt, Yennefer, une romance, un ami très proche).
+
+---
+
 ## Bilan de l'année
 
 - **Date de sortie confirmée ?**
