@@ -6,7 +6,7 @@ bannière: ciri
 
 > Fiche courte à garder sous la main pendant *The Witcher 4*.
 > Le détail est dans [Ciri - Vécu, relations et bonheur](Ciri%20-%20Vécu,%20relations%20et%20bonheur.md).
-> Dernière mise à jour : 23/12/2026
+> Dernière mise à jour : 24/12/2026
 > Les constantes et conseils ci-dessous sont **ma lecture** des livres et de *TW3*, pas des faits officiels.
 
 ---
@@ -61,6 +61,10 @@ bannière: ciri
   - le Sang Ancien : ses pouvoirs explosent avec ses émotions ;
   - la peur de l'abandon : réagir tout de suite plutôt qu'attendre de souffrir.
 - **Impulsive ≠ immature** *(interprétation)* : impulsive dans la **manière** (rire, colère, défi, risque), pas dans le **fond**. Elle ne trahit pas sur un coup de tête, reste loyale, protège les faibles.
+- **Une enfance inachevée** *(interprétation)* : pas immature dans ses valeurs, mais une part d'elle est restée enfant, parce qu'on lui a arraché son enfance.
+  - face au danger, elle est plus vieille que son âge ;
+  - face aux sentiments, elle est parfois plus jeune ;
+  - grandir, pour elle, ce n'est pas devenir sérieuse : c'est pouvoir jouer sans avoir peur que ça s'arrête.
 - **Comment la jouer** :
   - comme un acteur : savoir comment elle réagirait, sans avoir à l'être ;
   - **réactions** (ton, colère, prise de risque) : la laisser impulsive ;
