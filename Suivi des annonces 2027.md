@@ -6,7 +6,7 @@ bannière: brume
 
 > Cochez chaque rendez-vous une fois passé, et notez ce qui a été annoncé.
 > Le calendrier détaillé et les probabilités sont dans [CD Projekt - Studio, sortie et calendrier](CD%20Projekt%20-%20Studio,%20sortie%20et%20calendrier.md).
-> Dernière mise à jour : 23/12/2026
+> Dernière mise à jour : 26/12/2026
 
 ---
 
@@ -97,6 +97,16 @@ bannière: brume
 
 - **Si Ciri reprend le trône :** une fin ambiguë, mauvaise pour elle.
 - **Le choix le plus déchirant :** sauver le monde (ou une grande partie), ou une personne qu'elle aime (Geralt, Yennefer, une romance, un ami très proche).
+
+### Paris ajoutés le 26/12/2026
+
+| Pari | Ma confiance | Verdict |
+|---|---|---|
+| ***TW4* :** Ciri a demandé elle-même à passer l'épreuve des herbes | 100 % | |
+| ***TW4* :** Zayin lui a fait passer l'épreuve | 75 % | |
+| ***Songs of the Past* :** Ciri avoue à Geralt sa décision de devenir sorceleuse | 10 % | |
+| ***Songs of the Past* :** un simple indice sur sa décision (lettre, rumeur, allusion) | 80 % | |
+| ***Songs of the Past* :** Jaskier meurt | 50 % | |
 
 ### Ma théorie sur le temps *(spéculation, 23/12/2026)*
 
