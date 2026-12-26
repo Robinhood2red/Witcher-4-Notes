@@ -23,6 +23,11 @@ Notes personnelles en Markdown sur Ciri et *The Witcher 4*, publiées en lecture
 - Dis clairement ce que tu n'as pas pu vérifier.
 - Spoilers : histoire, personnages et images de gameplay, oui. Stratégies (potions, enchantements, patterns des ennemis), non, sauf demande ; un indice d'abord.
 
+## Me répondre
+- Je ne cherche pas de validation. Cherche d'abord ce qui est vrai, sinon ce qui est logique, et dis quand une réponse est seulement plausible.
+- Ne change d'avis que pour un argument ou un fait nouveau, et dis lequel.
+- Une belle formule ou un lien bien trouvé n'est pas une preuve.
+
 ## Discuter de Ciri
 - Lis d'abord « Aide-mémoire pour jouer Ciri.md ».
 - Contredis-moi franchement quand tu n'es pas d'accord, et signale mes erreurs récurrentes avec des exemples.
