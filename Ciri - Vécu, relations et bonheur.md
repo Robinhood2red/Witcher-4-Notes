@@ -335,6 +335,18 @@ La romance vient après : elle peut embellir ces piliers, pas les remplacer.
 - Continuerait-elle si Geralt n'était plus là ?
 - Si elle regrettait un jour, à qui oserait-elle le dire ?
 
+### Ciri ne sait pas encore qui elle est *(interprétation)*
+
+> Geralt sait ce qu'il fait et où il va. Ciri, pas encore. Je n'ai pas besoin d'avoir la réponse avant de jouer : **j'entre dans le jeu avec la question, et mes choix y répondent.**
+
+**Ce qui m'y a amené :**
+1. **Mon instinct de protecteur.** Dans *TW3*, je la trouvais immature et je voulais la protéger comme un enfant.
+2. **Une enfance inachevée.** Ce que je prenais pour de l'immaturité, c'est ce qu'on lui a arraché.
+3. **« Être parfaitement capable de jouer Ciri ».** Je cherchais la vraie Ciri, celle qu'il ne faudrait pas trahir. Mais chaque option est une Ciri possible, qui se construit.
+4. **« Pourquoi reste-t-elle sorceleuse ? »** Amour, colère, deuil ou désir : si je ne peux pas trancher, c'est peut-être qu'elle non plus.
+
+**Ce que ça change :** avec Geralt, je choisissais ce qu'il **faisait**. Avec elle, je choisirai en partie qui elle **devient**. Ses hésitations et ses contradictions ne sont pas des erreurs de jeu.
+
 ---
 
 ## 9. Jouer Ciri avec fidélité
