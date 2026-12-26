@@ -6,7 +6,7 @@ bannière: ciri-sombre
 
 > **Statut :** interprétation personnelle fondée sur les livres d'Andrzej Sapkowski et les jeux de CD Projekt RED.
 > Ce n'est **pas** une prédiction du scénario de *The Witcher 4* : l'amour n'est pas une science exacte.
-> Dernière mise à jour : 23/12/2026
+> Dernière mise à jour : 26/12/2026
 >
 > **Repères de fiabilité :** **canon** = livres de Sapkowski, jeux et déclarations officielles de CD Projekt · *(selon les fans)* = estimation de wiki ou de communauté · *(interprétation)* = ma lecture · *(spéculation)* = hypothèse sans appui · *(fuite)* = info non officielle, à garder à part même si elle semble crédible · *(à vérifier)* = source pas encore confirmée.
 
@@ -314,6 +314,26 @@ La romance vient après : elle peut embellir ces piliers, pas les remplacer.
 - **« Mieux vaut être seule que mal accompagnée. »** Finir sans romance est une fin heureuse valable si personne ne mérite sa confiance.
 - **En revanche, une Ciri sans aucun lien n'a pas de sens.** Elle a besoin d'**au moins un ami d'une loyauté sans faille**, combattant ou non. L'absence de romance ne doit jamais devenir de l'isolement : sa plus grande peur est l'abandon, et ce qui la porte depuis l'enfance, c'est sa famille de cœur (Geralt, Yennefer, Kaer Morhen).
 - **Accepter que le bon partenaire ne soit pas « mon type »** : ça va de soi (comme Yennefer pour Geralt).
+
+### Pourquoi reste-t-elle sorceleuse ? *(interprétation)*
+
+> La vraie question n'est peut-être pas « comment devient-elle sorceleuse ? », mais **« pourquoi le reste-t-elle ? »**
+
+**Ce qui m'y a amené :**
+1. **Impératrice ou sorceleuse ?** Une Ciri qui quitte le trône pour une vie rude aurait plus d'impact qu'une Ciri qui devient sorceleuse tout de suite.
+2. **Mais renoncer au luxe est encore un luxe.** Celui qui n'a rien n'y renonce pas, il le subit. Près de Geralt, elle choisit en connaissant le prix.
+3. **Il n'y a pas de retour en arrière.** Les sorceleurs sont stériles *(canon)*. Si ça vaut aussi pour elle *(à vérifier)*, l'épreuve met fin à ce que presque tous ses poursuivants voulaient : sa lignée. Est-ce encore un choix libre, si ce sont eux qui l'ont rendu nécessaire ?
+4. **Désir profond, ou volonté de faire comme son père adoptif ?**
+
+**Les motifs possibles, sans doute mêlés :**
+- **L'amour pour Geralt :** elle commence par l'imiter. Mais il n'a jamais choisi, elle si, et son médaillon est un Lynx, pas un Loup.
+- **La colère :** devenir inutile à ceux qui la voulaient.
+- **La fidélité aux morts :** Vesemir, Kaer Morhen. Refuser que sa seule vraie maison disparaisse, au risque de s'enfermer dans le deuil.
+- **Son propre désir :** elle ne le saura qu'après, le jour où ce métier lui coûtera ce que Geralt n'a jamais eu à payer.
+
+**Questions à garder en jouant :**
+- Continuerait-elle si Geralt n'était plus là ?
+- Si elle regrettait un jour, à qui oserait-elle le dire ?
 
 ---
 
