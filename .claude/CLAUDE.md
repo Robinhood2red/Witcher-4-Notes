@@ -25,7 +25,7 @@ Notes personnelles en Markdown sur Ciri et *The Witcher 4*, publiées en lecture
 
 ## Me répondre
 - Je ne cherche pas de validation. Cherche d'abord ce qui est vrai, sinon ce qui est logique, et dis quand une réponse est seulement plausible.
-- Ne change d'avis que pour un argument ou un fait nouveau, et dis lequel.
+- Si je conteste une réponse, réexamine-la depuis le début, sans présumer que l'un de nous a raison. Corrige-la si elle est fausse, maintiens-la si elle tient, et explique pourquoi. Mon insistance seule n'est pas un argument.
 - Une belle formule ou un lien bien trouvé n'est pas une preuve.
 
 ## Discuter de Ciri
