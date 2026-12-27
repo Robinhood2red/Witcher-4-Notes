@@ -6,7 +6,7 @@ bannière: ciri
 
 > Fiche courte à garder sous la main pendant *The Witcher 4*.
 > Le détail est dans [Ciri - Vécu, relations et bonheur](Ciri%20-%20Vécu,%20relations%20et%20bonheur.md).
-> Dernière mise à jour : 24/12/2026
+> Dernière mise à jour : 27/12/2026
 > Les constantes et conseils ci-dessous sont **ma lecture** des livres et de *TW3*, pas des faits officiels.
 
 ---
@@ -122,7 +122,7 @@ Instrumentalisation · décider à sa place · pactiser avec ses persécuteurs �
 - [ ] Laisser Ciri aller **seule** face à la Loge : une marque de confiance, pas un abandon.
 - [ ] La laisser tout casser dans le labo d'Avallac'h.
 - [ ] L'accompagner sur la tombe de Skjall.
-- [ ] Finir « Raison d'État » **avant la bataille finale contre la Chasse sauvage**, en défendant Roche, Ves et Thaler contre Dijkstra.
+- [ ] Finir « Raison d'État » **avant de lancer « On Thin Ice »** (la bataille finale contre la Chasse sauvage, titre anglais), en défendant Roche, Ves et Thaler contre Dijkstra.
 
 ### Le monde qui en résulte
 - Ciri est libre et sorceleuse. Geralt fait croire à Emhyr qu'elle est morte.

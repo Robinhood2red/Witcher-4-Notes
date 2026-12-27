@@ -24,7 +24,7 @@ bannière: montagnes
 
 ### Les autres projets Witcher
 - **The Witcher 3 Remastered** : sorti le 29 septembre 2026, gratuit pour les possesseurs du jeu, sur PC, PS5, Xbox Series X|S et Switch 2. Annoncé à la Gamescom 2026.
-- **The Witcher 3 – Songs of the Past** : troisième extension, payante, **2027**, sans date précise. Premier aperçu à la Gamescom 2026 (25 août), avec une nouvelle région, Letten. Co-développée avec Fool's Theory, prévue sur PC, PS5, Xbox Series X|S et Switch 2. La presse a avancé qu'elle pourrait servir de lien vers TW4 *(spéculation, non confirmé)*.
+- **The Witcher 3 – Songs of the Past** : troisième extension, payante, **2027**, sans date précise. Premier aperçu à la Gamescom 2026 (25 août), avec une nouvelle région, Letten. Co-développée avec Fool's Theory, prévue sur PC, PS5, Xbox Series X|S et Switch 2. Elle sert en partie de transition entre *TW3* et *TW4* (Philipp Weber, PC Games, décembre 2026).
 
 ---
 
@@ -118,6 +118,7 @@ bannière: montagnes
 - [IBTimes – casting et sortie en 2028](https://www.ibtimes.co.uk/lady-gaga-witcher-4-cast-2028-release-1838237)
 - [VGC – Songs of the Past officiel](https://www.videogameschronicle.com/news/the-witcher-3-if-officially-getting-a-third-expansion-songs-of-the-past/)
 - [GamesRadar – guide de Songs of the Past](https://www.gamesradar.com/games/the-witcher/the-witcher-3-songs-of-the-past-guide/)
+- [PC Games – interview de Philipp Weber (transition vers TW4)](https://www.pcgames.de/The-Witcher-4-Spiel-73629/Specials/Interview-Quest-Director-Philipp-Weber-Ciri-Lady-Gaga-1562607/)
 - [CD Projekt – annonce du remaster et de Songs of the Past](https://www.cdprojekt.com/en/media/news/the-witcher-3-wild-hunt-remastered-announced-songs-of-the-past-gets-first-look/)
 - [TechSpot – remaster gratuit, TW4 visé pour 2028](https://techspot.com/news/113605-witcher-3-free-remaster-witcher-4-targeting-2028-release.html)
 - [CD Projekt Red – communiqué officiel du 11/12/2026 (sortie en 2028, plateformes)](https://press.cdprojektred.com/en/news/1933/lady-gaga-matthew-lewis-and-travis-fimmel-join-the-witcher-4-cinematic-trailer-revealed-at-the-game-awards)
