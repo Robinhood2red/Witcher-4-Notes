@@ -6,7 +6,7 @@ bannière: brume
 
 > Cochez chaque rendez-vous une fois passé, et notez ce qui a été annoncé.
 > Le calendrier détaillé et les probabilités sont dans [CD Projekt - Studio, sortie et calendrier](CD%20Projekt%20-%20Studio,%20sortie%20et%20calendrier.md).
-> Dernière mise à jour : 26/12/2026
+> Dernière mise à jour : 27/12/2026
 
 ---
 
@@ -114,6 +114,14 @@ bannière: brume
 
 - **Ce que j'ai vu :** dans « World on the Brink », une horloge apparaît vers le milieu, juste avant la tempête.
 - **Ma lecture :** la tempête représente probablement la Conjonction, et l'horloge annonce son retour.
+
+### Ma théorie sur le début de TW4 *(spéculation, 27/12/2026)*
+
+> Tout le monde commence avec la même Ciri, de la même façon, comme avec Geralt dans *TW3*. Après la simulation de sauvegarde, une cinématique différente se déclenche selon la fin de *TW3*, puis quelques nuances apparaissent au cours du jeu.
+
+- **Pour :** *TW3* avait un début commun et une simulation des choix de *TW2*. *Cyberpunk 2077* avait trois prologues courts qui se rejoignaient.
+- **Point faible :** la fin où Ciri ne revient pas. Il faut une scène qui l'explique.
+- **Ce qui trancherait :** une déclaration sur la reprise des choix, ou les premières minutes de gameplay.
 
 ---
 
