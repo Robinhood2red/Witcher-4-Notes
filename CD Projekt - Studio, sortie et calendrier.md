@@ -6,7 +6,7 @@ bannière: montagnes
 
 > Tout ce qui concerne le studio, la date de sortie, les finances et les rendez-vous à suivre.
 > Pour Ciri et le contenu du jeu, voir [Ciri - Vécu, relations et bonheur](Ciri%20-%20Vécu,%20relations%20et%20bonheur.md).
-> Dernière mise à jour : 22/12/2026
+> Dernière mise à jour : 27/12/2026
 
 ---
 
@@ -17,7 +17,7 @@ bannière: montagnes
 - **Historique de la communication :**
   - Fin 2025, dans ses résultats financiers : pas de sortie en 2026. La presse en a déduit « 2027 au plus tôt ».
   - Le directeur financier, Piotr Nielubowicz, refusait alors de donner une date précise.
-- **Plateformes :** PlayStation 5, Xbox Series X|S et PC (GOG, Steam, Epic Games Store ; Battle.net *(à vérifier)*).
+- **Plateformes :** PlayStation 5, Xbox Series X|S et PC (GOG, Steam, Epic Games Store, Battle.net). Plus d'un million d'ajouts en liste de souhaits en moins de 24 heures (décembre 2026).
 - **Moteur :** Unreal Engine 5 (abandon du moteur maison REDengine).
 - **Trilogie :** le studio vise **trois jeux Witcher en six ans**. Selon TechSpot, ces six ans courent à partir de la **fin de la production de TW4**, pas d'aujourd'hui.
 - **Extensions de TW4 :** peu probables, mais pas exclues : ce serait « difficile » à cause de ce plan de trois jeux en six ans (Michał Nowakowski, mai 2026).
@@ -122,3 +122,4 @@ bannière: montagnes
 - [TechSpot – remaster gratuit, TW4 visé pour 2028](https://techspot.com/news/113605-witcher-3-free-remaster-witcher-4-targeting-2028-release.html)
 - [CD Projekt Red – communiqué officiel du 11/12/2026 (sortie en 2028, plateformes)](https://press.cdprojektred.com/en/news/1933/lady-gaga-matthew-lewis-and-travis-fimmel-join-the-witcher-4-cinematic-trailer-revealed-at-the-game-awards)
 - [Game Informer – pas d'extensions à attendre pour TW4](https://gameinformer.com/2026/05/29/dont-expect-witcher-4-expansions-as-cdpr-ceo-says-the-studio-wants-to-release-3-witcher)
+- [AllKeyShop – boutiques PC et million de listes de souhaits](https://www.allkeyshop.com/blog/witcher-4-1-million-wishlists-lady-gaga-reveal-news-d/)
